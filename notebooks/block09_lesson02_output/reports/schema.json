@@ -1,0 +1,56 @@
+{
+  "orders.csv": {
+    "primary_key": "order_id",
+    "fields": {
+      "order_id": {
+        "type": "string",
+        "required": true,
+        "unique": true
+      },
+      "product_id": {
+        "type": "string",
+        "required": true,
+        "reference": "products.product_id"
+      },
+      "city": {
+        "type": "string",
+        "required": true,
+        "nonempty": true
+      },
+      "quantity": {
+        "type": "integer",
+        "required": true,
+        "min": 1,
+        "max": 3
+      },
+      "promised_days": {
+        "type": "integer",
+        "required": true,
+        "min": 1,
+        "max": 30
+      },
+      "ordered_at": {
+        "type": "date",
+        "required": true,
+        "format": "YYYY-MM-DD"
+      }
+    }
+  },
+  "products.json": {
+    "primary_key": "product_id",
+    "fields": [
+      "product_id",
+      "category",
+      "unit_price"
+    ]
+  },
+  "events.jsonl": {
+    "primary_key": "event_id",
+    "fields": [
+      "event_id",
+      "order_id",
+      "event_type",
+      "event_at"
+    ]
+  }
+}
