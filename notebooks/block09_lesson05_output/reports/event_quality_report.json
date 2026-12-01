@@ -1,0 +1,28 @@
+{
+  "lesson": "9.5",
+  "source": "готовые данные занятия 9.3",
+  "products_source": "каталог занятия 9.4",
+  "raw_events": 541,
+  "valid_events": 535,
+  "rejected_events": 6,
+  "orders": 178,
+  "orders_delivered": 133,
+  "orders_with_delay_signal": 45,
+  "orders_returned": 1,
+  "event_types": {
+    "created": 178,
+    "delayed": 45,
+    "delivered": 133,
+    "returned": 1,
+    "shipped": 178
+  },
+  "rejection_reasons": {
+    "duplicate_event_id": 1,
+    "unknown_order_id": 1,
+    "invalid_timestamp": 1,
+    "required_field_missing": 1,
+    "event_before_created_or_missing_created": 1,
+    "invalid_json": 1
+  },
+  "time_assumption": "Timestamps without timezone interpreted as UTC for teaching only"
+}
