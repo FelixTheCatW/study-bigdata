@@ -1,0 +1,30 @@
+{
+  "lesson": "9.8",
+  "source": "Фрагмент CLEAN-файла 9.7: block09_lesson07_output\\data\\processed\\events_clean.csv",
+  "provenance_note": "SLA/deadlines and delivery outcomes are separately simulated for teaching; event_at in 9.7 is not suitable for SLA labeling",
+  "total_orders": 41,
+  "completed": 30,
+  "uncompleted_unlabeled": 11,
+  "labels": {
+    "on_time_0": 19,
+    "late_1": 11,
+    "exact_boundary_on_time": 7
+  },
+  "n_annotated": 30,
+  "disagreements": 6,
+  "initial_metrics": {
+    "agreement_pct": 80.0,
+    "expected_agreement_pct": 50.67,
+    "cohen_kappa": 0.5946
+  },
+  "reviewed_metrics": {
+    "agreement_pct": 100.0,
+    "expected_agreement_pct": 53.56,
+    "cohen_kappa": 1.0
+  },
+  "gold_accuracy_a_pct": 90.0,
+  "gold_accuracy_b_pct": 90.0,
+  "extra_boundary_case": true,
+  "no_external_network": true,
+  "ml_leakage_warning": "Не включайте delivered_at, late_delivery и post-order statuses во входные признаки прогнозирования в момент оформления заказа"
+}
