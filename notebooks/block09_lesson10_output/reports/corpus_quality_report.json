@@ -1,0 +1,23 @@
+{
+  "topic": "9.10 NLP/RAG text corpus",
+  "source_mode": "standalone_synthetic_catalog",
+  "as_of_date": "2026-11-14",
+  "synthetic_policy_documents": true,
+  "raw_documents": 20,
+  "quality_valid": 17,
+  "quality_rejected": 3,
+  "archived_documents": 2,
+  "active_documents": 15,
+  "chunks": 15,
+  "chunk_words": 55,
+  "overlap_words": 9,
+  "retrieval_test_questions": 5,
+  "hit_at_3": 1.0,
+  "current_returns_version": "POL-RETURN-V2",
+  "chunk_size_experiment": {
+    "25": 43,
+    "35": 30,
+    "55": 15
+  },
+  "note": "Только синтетические учебные документы; поиск TF-IDF, без генерации ответов/LLM."
+}
