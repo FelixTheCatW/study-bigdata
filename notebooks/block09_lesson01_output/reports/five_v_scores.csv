@@ -1,0 +1,5 @@
+﻿Источник,Volume,Velocity,Variety,Veracity,Value
+orders.csv,3,3,2,2,5
+products.json,1,1,2,4,4
+events.jsonl,4,5,3,3,5
+sensor_warehouse.jsonl,2,5,4,3,3
