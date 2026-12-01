@@ -1,0 +1,42 @@
+{
+  "lesson": "9.11 Данные для Computer Vision",
+  "source": "локальный синтетический каталог (автономный режим)",
+  "image_origin": "synthetic_Pillow_not_real_photographs",
+  "raw_count": 23,
+  "accepted_count": 18,
+  "rejected_count": 5,
+  "rejection_reasons": {
+    "missing_file": 1,
+    "unreadable_image": 1,
+    "wrong_size": 1,
+    "duplicate_content": 1,
+    "bbox_out_of_bounds": 1
+  },
+  "class_counts": {
+    "intact": 12,
+    "damaged": 6
+  },
+  "train_test_counts": {
+    "train": {
+      "intact": 9,
+      "damaged": 4
+    },
+    "test": {
+      "intact": 3,
+      "damaged": 2
+    }
+  },
+  "image_dimensions": {
+    "width": 256,
+    "height": 192
+  },
+  "annotation_count": 24,
+  "hash_overlap_train_test": 0,
+  "class_ratio": 2.0,
+  "limitations": [
+    "Изображения нарисованы алгоритмом, не являются фотографиями реальных товаров.",
+    "Одинаковый продукт встречается в обеих выборках: для новых товаров нужен group split по product_id.",
+    "SHA-256 определяет точные дубли файлов, но не визуально похожие копии.",
+    "Рамки разметки получены из генератора, ручная проверка не моделируется."
+  ]
+}
