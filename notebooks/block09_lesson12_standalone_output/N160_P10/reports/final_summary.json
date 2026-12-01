@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "test": {
+      "accuracy": 0.52,
+      "f1_late_1": 0.0
+    },
+    "valid": {
+      "accuracy": 0.48,
+      "f1_late_1": 0.0
+    }
+  },
+  "clean_rows": {
+    "events": 480,
+    "orders": 160,
+    "products": 8
+  },
+  "labels": {
+    "known": 125,
+    "late_1": 59,
+    "ontime_0": 66,
+    "unknown": 35
+  },
+  "n_orders": 160,
+  "output_directory": "block09_lesson12_standalone_output\\N160_P10",
+  "page_size": 10,
+  "reproducibility": "sha256_matched",
+  "source_rows": {
+    "events": 485,
+    "orders": 164,
+    "products": 8
+  },
+  "splits": {
+    "test": 25,
+    "train": 75,
+    "valid": 25
+  },
+  "status": "passed"
+}

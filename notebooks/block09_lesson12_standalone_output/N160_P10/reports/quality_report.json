@@ -1,0 +1,54 @@
+{
+  "api": "local_simulation_no_http",
+  "baseline": {
+    "test": {
+      "accuracy": 0.52,
+      "f1_late_1": 0.0
+    },
+    "valid": {
+      "accuracy": 0.48,
+      "f1_late_1": 0.0
+    }
+  },
+  "clean": {
+    "events": 480,
+    "orders": 160,
+    "products": 8
+  },
+  "labels": {
+    "known": 125,
+    "late_1": 59,
+    "ontime_0": 66,
+    "unknown": 35
+  },
+  "raw": {
+    "events": 485,
+    "orders": 164,
+    "products": 8
+  },
+  "reject_reasons": {
+    "events": {
+      "duplicate_event_id": 1,
+      "event_before_order": 1,
+      "invalid_event_at": 1,
+      "unknown_event_type": 1,
+      "unknown_order_id": 1
+    },
+    "orders": {
+      "duplicate_order_id": 1,
+      "empty_city": 1,
+      "invalid_quantity": 1,
+      "unknown_product_id": 1
+    }
+  },
+  "rejected": {
+    "events": 5,
+    "orders": 4
+  },
+  "source": "embedded_synthetic_notebook",
+  "splits": {
+    "test": 25,
+    "train": 75,
+    "valid": 25
+  }
+}
