@@ -1,0 +1,6 @@
+﻿question,expected_doc_id,top1_doc_id,top1_score,hit_at_3,expected_rank,top3_ids
+Как подать заявку на возврат и сколько дней для этого даётся?,POL-RETURN-V2,POL-RETURN-V2,0.3471,True,1,POL-RETURN-V2; PRODUCT-P001; PRODUCT-P007
+Сколько дней занимает стандартная доставка после подтверждения?,POL-SHIP-V2,POL-SHIP-V2,0.3405,True,1,POL-SHIP-V2; FAQ-DELIVERY; POL-RETURN-V2
+Как оплатить заказ картой?,POL-PAY-V1,POL-PAY-V1,0.2385,True,1,POL-PAY-V1; FAQ-PAY; POL-RETURN-V2
+Какая цена товара USB-хаб P003?,PRODUCT-P003,PRODUCT-P003,0.2939,True,1,PRODUCT-P003; PRODUCT-P007; PRODUCT-P008
+Как посмотреть статус доставки заказа по номеру?,FAQ-TRACK,FAQ-DELIVERY,0.2335,True,2,FAQ-DELIVERY; FAQ-TRACK; POL-SHIP-V2

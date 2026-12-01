@@ -1,0 +1,3 @@
+﻿doc_id,logical_id,version,effective_at,source
+POL-SHIP-V1,POL-SHIP,1.0,2026-09-01,data/raw/documents/POL-SHIP-V1.txt
+POL-RETURN-V1,POL-RETURN,1.0,2026-09-01,data/raw/documents/POL-RETURN-V1.txt
