@@ -1,0 +1,19 @@
+{
+  "lesson": "9.3",
+  "source": "данные занятия 9.2",
+  "api_mode": "local_mock_no_http",
+  "endpoint": "/api/v1/delivery-events",
+  "page_size": 5,
+  "max_retries": 2,
+  "collection_complete": true,
+  "source_orders": 178,
+  "server_events": 537,
+  "received_events": 537,
+  "accepted_events": 534,
+  "rejected_events": 3,
+  "requests": 108,
+  "status_codes": {
+    "200": 108
+  },
+  "generated_at_utc": "2026-12-01T03:54:20.838802+00:00"
+}
