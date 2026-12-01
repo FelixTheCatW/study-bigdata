@@ -1,0 +1,4 @@
+﻿event_id,order_id,product_id,city,event_type,event_at,quantity,order_value_rub
+E000000018,O000000006,P002,,shipped,2026-09-15T14:00:00,2,0
+E000010002,O000003328,P006,Москва,unknown,2026-09-01T12:00:00,3,0
+E000155556,O000051755,P008,Тверь,delivered,2026-09-12T02:00:00,1,-100

@@ -1,0 +1,4 @@
+﻿chunksize,seconds,max_chunk_dataframe_mib,valid_rows,order_value_rub
+1000,2.777,0.37,199997,110854920
+10000,0.772,3.71,199997,110854920
+50000,0.552,18.53,199997,110854920
