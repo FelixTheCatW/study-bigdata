@@ -1,0 +1,28 @@
+{
+  "lesson": "9.4",
+  "source_type": "local_html",
+  "network_requests": 0,
+  "html_file": "block09_lesson04_output\\data\\raw\\local_catalog.html",
+  "cards_total": 13,
+  "cards_valid": 8,
+  "cards_rejected": 5,
+  "missing_prices": 2,
+  "rejection_reasons": {
+    "missing_price": 2,
+    "invalid_price_format": 1,
+    "duplicate_product_id": 1,
+    "missing_product_id": 1
+  },
+  "products_by_category": {
+    "дом": 2,
+    "книги": 2,
+    "спорт": 2,
+    "электроника": 2
+  },
+  "outputs": [
+    "block09_lesson04_output\\data\\processed\\html_products.csv",
+    "block09_lesson04_output\\data\\rejected\\html_products_rejected.csv",
+    "block09_lesson04_output\\data\\processed\\html_products.jsonl",
+    "block09_lesson04_output\\reports\\product_categories.png"
+  ]
+}
