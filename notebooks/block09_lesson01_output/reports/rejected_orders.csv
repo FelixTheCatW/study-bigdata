@@ -1,0 +1,4 @@
+﻿order_id,product_id,city,quantity,promised_days,ordered_at
+O00003,P006,,4,2,2026-09-12
+O00008,P006,Казань,-3,3,2026-09-11
+O00005,P004,Тверь,2,4,2026-09-03

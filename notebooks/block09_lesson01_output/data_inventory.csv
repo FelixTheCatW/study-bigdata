@@ -1,0 +1,5 @@
+﻿source,format,records,owner,updates,join_key,risk,value
+orders.csv,CSV,251,сайт заказов,каждый день,"order_id, product_id","повторы, пустые поля",заказ и его условия
+products.json,JSON,8,каталог товаров,раз в неделю,product_id,устаревшая цена,характеристики товара
+events.jsonl,JSONL,464,служба доставки,по событию,order_id,нет события доставки,факт доставки
+sensor_warehouse.jsonl,JSONL,48,датчики склада,каждый час,sensor_id,неверные показания,условия на складе (отдельный источник)
