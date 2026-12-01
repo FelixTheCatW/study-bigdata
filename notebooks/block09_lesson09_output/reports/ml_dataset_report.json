@@ -1,0 +1,58 @@
+{
+  "source_mode": "labeled_9_8_plus_synthetic_order_attributes_synthetic_categories",
+  "label_provenance": "synthetic_SLA_scenario_9_8",
+  "total_orders": 41,
+  "labeled_orders": 30,
+  "unlabeled_orders": 11,
+  "split_counts": {
+    "train": 15,
+    "valid": 9,
+    "test": 6
+  },
+  "features": [
+    "city",
+    "category",
+    "quantity",
+    "order_value_rub",
+    "promised_hour"
+  ],
+  "excluded_future_fields": [
+    "date_source",
+    "delivered_at",
+    "event_at",
+    "events_count",
+    "has_delay_signal",
+    "has_delivered",
+    "late_delivery",
+    "order_id"
+  ],
+  "validation_metrics": {
+    "DummyClassifier": {
+      "accuracy": 0.5556,
+      "precision_1": 0.0,
+      "recall_1": 0.0,
+      "f1_1": 0.0
+    },
+    "LogisticRegression": {
+      "accuracy": 0.5556,
+      "precision_1": 0.5,
+      "recall_1": 0.25,
+      "f1_1": 0.3333
+    }
+  },
+  "selection_rule": "highest Valid F1, then accuracy; baseline on ties",
+  "selected_model": "LogisticRegression",
+  "test_metrics_once": {
+    "accuracy": 0.6667,
+    "precision_1": 0.5,
+    "recall_1": 0.5,
+    "f1_1": 0.5
+  },
+  "limitations": [
+    "Only 30 labeled synthetic orders: highly unstable metrics",
+    "SLA and delivery times are synthetic; not actual delivery performance",
+    "Temporal proxy promised_at; real systems should use order_created_at and label availability",
+    "Catalog price values differ across educational modules; order_value_rub taken from created event",
+    "No proof of generalization or fairness; require larger independent real dataset"
+  ]
+}
