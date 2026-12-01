@@ -1,0 +1,20 @@
+{
+  "files_checked": 12,
+  "passed": true,
+  "raw_unchanged": true,
+  "recomputed_csv_files": 10,
+  "result_sha256": {
+    "data\\processed\\events_clean.csv": "80fec67c2087dec77e6871ed79033857a5b238177ce4bc88fceade7ec15196e6",
+    "data\\processed\\labeled_orders.csv": "cf2a0b70a515a0404967cb1248a584a0b98d2a88b60b1f87510992350eecac73",
+    "data\\processed\\orders_clean.csv": "f48ff293c2fd9a9ae2db055d347219a2df5c91fbe377663f678cf1b13d55ee29",
+    "data\\processed\\orders_unlabeled.csv": "e2f83387e6936483260403bf9ff19ecd112aa4563808fd676268bf44463ec935",
+    "data\\processed\\products_clean.csv": "84b31782b275a65119678e6249db732ca2242ce7879d3ffc626dd5af2009cfa7",
+    "data\\processed\\test.csv": "fd123e06bc7dd5e127163e3bd0a1e4b673a510b533c23017d03fce1ac375d5bd",
+    "data\\processed\\train.csv": "8983c9cfb6dcc873c6fc5d80d453601d92fffaf1147881da51bc51d1da8af8cf",
+    "data\\processed\\valid.csv": "d8c82653c2967d55f58f76e652293abe53c6fb644610a8bcabcb1e969dff9104",
+    "data\\rejected\\events_rejected.csv": "12b0cd00069bb8b609eeeda333100b0a98512df57d8a15f9caab10c6835117bc",
+    "data\\rejected\\orders_rejected.csv": "66fc5df44b3b112dde626734936c4550933d543ed1ad5fe0de96081a13593279",
+    "reports\\data_card.md": "7b69c4a69c46764d3e8d60c817c73447bcccf4c4f0eb86ee22c465a0d1038489",
+    "reports\\quality_report.json": "bcc5ae5c327a27384c55b3498e32dd92147b21300749d8e086ccd6abec17201b"
+  }
+}

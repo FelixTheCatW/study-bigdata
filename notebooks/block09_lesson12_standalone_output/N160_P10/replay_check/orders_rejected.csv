@@ -1,0 +1,5 @@
+source_row,order_id,reason
+162,O000000001,duplicate_order_id
+163,O_BAD_PROD,unknown_product_id
+164,O_BAD_QTY,invalid_quantity
+165,O_BAD_CITY,empty_city

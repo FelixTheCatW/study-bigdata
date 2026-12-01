@@ -1,0 +1,6 @@
+event_id,order_id,reason
+E000000002,O000000001,duplicate_event_id
+E000000481,O_NOT_FOUND,unknown_order_id
+E000000482,O000000002,invalid_event_at
+E000000483,O000000003,event_before_order
+E000000484,O000000004,unknown_event_type
