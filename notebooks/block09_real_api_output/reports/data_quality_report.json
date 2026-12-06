@@ -1,0 +1,37 @@
+{
+  "city": "Берлин",
+  "request_utc": "2026-12-01T17:32:21.544833+00:00",
+  "source_rows": {
+    "weather": 96,
+    "air_quality": 96
+  },
+  "combined_rows": 96,
+  "coverage": {
+    "both": 96,
+    "left_only": 0,
+    "right_only": 0
+  },
+  "analysis_pairs": 96,
+  "missing_combined": {
+    "city": 0,
+    "timestamp_utc": 0,
+    "temperature_2m": 0,
+    "relative_humidity_2m": 0,
+    "precipitation": 0,
+    "wind_speed_10m": 0,
+    "pm2_5": 0,
+    "pm10": 0,
+    "european_aqi": 0,
+    "_merge": 0
+  },
+  "unique_key": true,
+  "data_type_note": "Модельные данные Open-Meteo; для прогноза будущие значения не являются наблюдениями",
+  "raw_sha256": {
+    "weather": "3e58c67e2f537a5e6971baaf3e126f09673568aebb95f5c13e185ec303d90f48",
+    "air_quality": "705c9dc1b4845857a5b88afe65b3b5b2e03093d5dfc44f45be9d78184afb579b"
+  },
+  "request_urls": {
+    "weather": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Cwind_speed_10m&past_days=2&forecast_days=2&timezone=UTC",
+    "air_quality": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=52.52&longitude=13.41&hourly=pm2_5%2Cpm10%2Ceuropean_aqi&past_days=2&forecast_days=2&timezone=UTC"
+  }
+}
